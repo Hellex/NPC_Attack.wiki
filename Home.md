@@ -19,7 +19,8 @@ Note: It is the goal of all of these features to be quick and intuitive.
 * Add in the ability for the dungeon master to assign certain amounts of NPC's to certain characters.  
 ex. 2 NPC's attached to John, and 3 attached to mike. So each time the dungeon master tells the program to roll it will 2 attacks against John's number and 3 attacks against Mike's.  
 
-* Add in the ability to customize the rolling system. Allowing for the dungeon master to set-up or perhaps pick from  a list of roll methods.  
+* Add in the ability to customize the rolling system. Allowing for the dungeon master to set-up or perhaps pick from  a list of roll methods.
+  
 ex. D20 method or D10 dice pool method.
 
 * Add in the ability to customize the critical hit system. Allowing the dungeon master to perhaps create his own or pick from a list. This would include the ability to add a critical failure system as well.
@@ -31,7 +32,7 @@ ex. dungeon master taps the up arrow key and the most recent roll's input appear
 ex. The dungeon master could make a macro with John's armor class. So when he press j a single roll is made against a target number equal to John's armor class.
 
 * Add the ability for bonuses to be attached to rolls. So if perhaps there was some system in place where if an NPC only hit the target because of a bonus (perhaps a moral bonus or some such) then the damage he would normal deal is instead dealt to the armor of the target.  
-ex. Hit(s): 0 
+ex. Hit(s): 0  
     Glancing Blow: 1
 
 * Make the system have a GUI. This is a much later goal that will probably come near the end once the terminal based one is "Finished" so that there will be options for preference.
