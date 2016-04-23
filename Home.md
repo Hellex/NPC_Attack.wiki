@@ -30,10 +30,10 @@ ex. dungeon master taps the up arrow key and the most recent roll's input appear
 *Add a macro system so that the dungeon master can perhaps enter a single letter and the program will roll a preset amount of dice with a preset target value.  
 ex. The dungeon master could make a macro with John's armor class. So when he press j a single roll is made against a target number equal to John's armor class.
 
-*Add the ability for bonuses to be attached to rolls. So if perhaps there was some system in place where if an NPC only hit the target because of a bonus (perhaps a moral bonus or some such) then the damage he would normal deal is instead dealt to the armor of the target.  
++Add the ability for bonuses to be attached to rolls. So if perhaps there was some system in place where if an NPC only hit the target because of a bonus (perhaps a moral bonus or some such) then the damage he would normal deal is instead dealt to the armor of the target.  
 ex. Hit(s): 0 
     Glancing Blow: 1
 
-*Make the system have a GUI. This is a much later goal that will probably come near the end once the terminal based one is "Finished" so that there will be options for preference.
++Make the system have a GUI. This is a much later goal that will probably come near the end once the terminal based one is "Finished" so that there will be options for preference.
 
 
