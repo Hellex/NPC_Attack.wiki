@@ -3,7 +3,7 @@
 #Brief Description
 
 This program was designed for use with a Pen&Paper Role-Playing Game.  
-The idea is for the dungeon master to have the ability to tell the computer to roll many attacks at once. It would also display the results in a easy to read format so he doesn't have to spend time on figuring out who hit who.
+The idea is for the dungeon master to have the ability to tell the computer to roll many attacks at once. Displaying the results in an easy to read format so he doesn't have to spend time on figuring out who hit who.
 
 The hope is for this to become a powerful tool that will allow the dungeon master to sit back and tell the story as all of the math of combat is handled for him.
 
